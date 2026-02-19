@@ -15,4 +15,4 @@ Sprint Retrospectives
 
 
 Scrum Meetings
-* [[Scrum Meeting 02-17|(https://github.com/WSU-4110/LexAI/wiki/Scrum-Meeting-02%E2%80%9017)]]
+*[Scrum Meeting 02-17}(https://github.com/WSU-4110/LexAI/wiki/Scrum-Meeting-02%E2%80%9017)
