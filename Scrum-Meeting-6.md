@@ -1,4 +1,4 @@
-People: Hassan, Mirshod, Leah
+People: All
 Length: 1 hour
 Date: 02/20
 
