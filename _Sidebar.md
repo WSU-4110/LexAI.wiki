@@ -24,3 +24,4 @@ Scrum Meetings
 * [[Scrum Meeting 6|Scrum Meeting 6]]
 * [[Scrum Meeting 7|Scrum Meeting 7]]
 * [[Scrum Meeting 8|Scrum Meeting 8]]
+* [[Scrum Meeting 9|Scrum Meeting 9]]
