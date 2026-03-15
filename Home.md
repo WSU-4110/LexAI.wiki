@@ -18,8 +18,8 @@ The following students are participating in this group project:
 
 
 ### Technical Architecture
-* **Frontend:** [e.g., React, Swift, Tkinter]
-* **Backend:** [e.g., Node.js, Python/Flask, Firebase]
-* **Tools/APIs:** [e.g., OpenAI API, Raspberry Pi, Docker]
+* SwiftUI
+* Firebase, Python, Swift Combine
+* Runpods, Pinecone
 
 ---
