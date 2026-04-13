@@ -2,4 +2,4 @@ In sprint 2, our group accomplished polishing up the collapsible sidebar with a 
 
 Members: All (virtual)
 Length: 45 minutes
-Date: 02/10
+Date: 03/10
