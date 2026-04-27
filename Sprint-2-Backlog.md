@@ -1,7 +1,9 @@
-Accomplished Tasks:
+### Accomplished Tasks
 
-Mirshod - Legal Disclaimer popup & Legislation Bills Storage  
-Hassan - Improve HomeView UI  
-Leah - Document Scan Feature, Language Select  
-Ayaan - Backend to allow for multi-language detection and response  
-Sara - Improve on collapsible sidebar and added more features on the sidebar
+| Team Member | Contributions |
+|------------|--------------|
+| Mirshod | Legal disclaimer popup, legislation/bills storage |
+| Hassan | Improved HomeView UI |
+| Leah | Document scanning feature, language selection |
+| Ayaan | Backend support for multi-language detection and responses |
+| Sara | Enhanced collapsible sidebar, added new sidebar features |
