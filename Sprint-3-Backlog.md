@@ -1,7 +1,9 @@
-Accomplished Tasks:
+## Accomplished Tasks
 
-Mirshod - PineCone MetaData, upsertion of legal data, and chat storage.  
-Hassan - AI authentication and prompt model.  
-Leah - Improving HomeView UI, improving document upload, and helped with unit tests to ensure build could succeed.  
-Ayaan - Worked with Runpods for the application, worked on the translation pipeline, and integrated chat functionality to support multilingual interaction.  
-Sara - Upgraded the Sidebar by including a "find lawyers near me" tab, allowing new chats to access old chats, updating general UI of the Sidebar.
+| Team Member | Contributions |
+|------------|--------------|
+| Mirshod    | Pinecone metadata, upsertion of legal data, chat storage |
+| Hassan     | AI authentication, prompt model |
+| Leah       | Improved HomeView UI, enhanced document upload, contributed to unit testing for build stability |
+| Ayaan      | Integrated RunPods, built translation pipeline, enabled multilingual chat functionality |
+| Sara       | Enhanced Sidebar UI, added "Find lawyers near me" feature, enabled access to previous chats in new sessions |
